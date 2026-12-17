@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checked_at": "2026-12-17 06:11:21 UTC",
+  "checked_at": "2026-12-17 13:21:31 UTC",
   "vantage": "GitHub Actions",
   "warnings": [
     "m3u.cl Chile: HTTP 403: acceso restringido; no prueba geobloqueo"
@@ -20,17 +20,17 @@
           "source": "Catálogo aprobado",
           "state": "unverified",
           "detail": "HTTP 403: acceso restringido; no prueba geobloqueo",
-          "latency_ms": 1045
+          "latency_ms": 1932
         },
         {
           "host": "redirector.dps.live",
           "source": "Catálogo aprobado",
           "state": "unverified",
           "detail": "HTTP 403: acceso restringido; no prueba geobloqueo",
-          "latency_ms": 1239
+          "latency_ms": 1569
         }
       ],
-      "latency_ms": 1045
+      "latency_ms": 1932
     },
     {
       "id": "Mega.cl",
@@ -46,21 +46,21 @@
           "source": "Catálogo aprobado",
           "state": "online",
           "detail": "HLS, segmentos, vídeo y audio comprobados",
-          "latency_ms": 7952,
+          "latency_ms": 11214,
           "video": {
             "codec_name": "h264",
             "codec_type": "video",
             "width": 1920,
             "height": 1080,
-            "nb_read_packets": "180"
+            "nb_read_packets": "179"
           },
           "audio": {
             "codec_name": "aac",
             "codec_type": "audio",
             "sample_rate": "48000",
             "channels": 2,
-            "nb_read_packets": "282",
-            "rms_dbfs": -23.7,
+            "nb_read_packets": "281",
+            "rms_dbfs": -26.0,
             "clipping_percent": 0.0
           }
         },
@@ -69,7 +69,7 @@
           "source": "Catálogo aprobado",
           "state": "online",
           "detail": "HLS, segmentos, vídeo y audio comprobados",
-          "latency_ms": 8882,
+          "latency_ms": 13267,
           "video": {
             "codec_name": "h264",
             "codec_type": "video",
@@ -83,7 +83,7 @@
             "sample_rate": "48000",
             "channels": 2,
             "nb_read_packets": "282",
-            "rms_dbfs": -25.1,
+            "rms_dbfs": -28.6,
             "clipping_percent": 0.0
           }
         }
@@ -93,8 +93,8 @@
         "codec_type": "audio",
         "sample_rate": "48000",
         "channels": 2,
-        "nb_read_packets": "282",
-        "rms_dbfs": -23.7,
+        "nb_read_packets": "281",
+        "rms_dbfs": -26.0,
         "clipping_percent": 0.0
       },
       "video": {
@@ -102,9 +102,9 @@
         "codec_type": "video",
         "width": 1920,
         "height": 1080,
-        "nb_read_packets": "180"
+        "nb_read_packets": "179"
       },
-      "latency_ms": 7952
+      "latency_ms": 11214
     },
     {
       "id": "ChileVision.cl",
@@ -120,91 +120,43 @@
           "source": "Catálogo aprobado",
           "state": "unverified",
           "detail": "HTTP 403: acceso restringido; no prueba geobloqueo",
-          "latency_ms": 425
+          "latency_ms": 855
         },
         {
           "host": "redirector.dps.live",
           "source": "iptv-org Chile",
           "state": "unverified",
           "detail": "HTTP 403: acceso restringido; no prueba geobloqueo",
-          "latency_ms": 875
+          "latency_ms": 1646
         }
       ],
-      "latency_ms": 425
+      "latency_ms": 855
     },
     {
       "id": "TVPlus.cl",
       "name": "TV+ (TV Más)",
       "group": "Nacionales",
-      "state": "online",
-      "detail": "HLS, segmentos, vídeo y audio comprobados",
-      "verified_backups": 1,
+      "state": "offline",
+      "detail": "Tiempo agotado al decodificar audio",
+      "verified_backups": 0,
       "candidate_count": 2,
       "attempts": [
         {
           "host": "redirector.rudo.video",
           "source": "Catálogo aprobado",
-          "state": "online",
-          "detail": "HLS, segmentos, vídeo y audio comprobados",
-          "latency_ms": 3338,
-          "video": {
-            "codec_name": "h264",
-            "codec_type": "video",
-            "width": 1280,
-            "height": 720,
-            "nb_read_packets": "180"
-          },
-          "audio": {
-            "codec_name": "aac",
-            "codec_type": "audio",
-            "sample_rate": "48000",
-            "channels": 2,
-            "nb_read_packets": "285",
-            "rms_dbfs": -20.6,
-            "clipping_percent": 0.0
-          }
+          "state": "offline",
+          "detail": "Tiempo agotado al decodificar audio",
+          "latency_ms": 51024
         },
         {
           "host": "jireh-8-hls-video-us-isp.dps.live",
           "source": "iptv-org Chile",
-          "state": "online",
-          "detail": "HLS, segmentos, vídeo y audio comprobados",
-          "latency_ms": 21448,
-          "video": {
-            "codec_name": "h264",
-            "codec_type": "video",
-            "width": 1280,
-            "height": 720,
-            "nb_read_packets": "151"
-          },
-          "audio": {
-            "codec_name": "aac",
-            "codec_type": "audio",
-            "sample_rate": "48000",
-            "channels": 2,
-            "nb_read_packets": "234",
-            "rms_dbfs": -21.2,
-            "clipping_percent": 0.0
-          }
+          "state": "offline",
+          "detail": "Tiempo agotado al decodificar audio",
+          "latency_ms": 50593
         }
       ],
-      "audio": {
-        "codec_name": "aac",
-        "codec_type": "audio",
-        "sample_rate": "48000",
-        "channels": 2,
-        "nb_read_packets": "285",
-        "rms_dbfs": -20.6,
-        "clipping_percent": 0.0
-      },
-      "video": {
-        "codec_name": "h264",
-        "codec_type": "video",
-        "width": 1280,
-        "height": 720,
-        "nb_read_packets": "180"
-      },
-      "latency_ms": 3338
+      "latency_ms": 51024
     },
     {
       "id": "TVN.cl",
@@ -220,33 +172,33 @@
           "source": "Catálogo aprobado",
           "state": "unverified",
           "detail": "HTTP 403: acceso restringido; no prueba geobloqueo",
-          "latency_ms": 116
+          "latency_ms": 205
         },
         {
           "host": "mdstrm.com",
           "source": "Reproductor público de TVN",
           "state": "unverified",
           "detail": "HTTP 403: acceso restringido; no prueba geobloqueo",
-          "latency_ms": 27
+          "latency_ms": 104
         }
       ],
-      "latency_ms": 116
+      "latency_ms": 205
     },
     {
       "id": "LaRed.cl",
       "name": "La Red",
       "group": "Nacionales",
-      "state": "warning",
-      "detail": "Muestra casi silenciosa; puede ser una pausa de programación",
+      "state": "online",
+      "detail": "HLS, segmentos, vídeo y audio comprobados",
       "verified_backups": 0,
       "candidate_count": 1,
       "attempts": [
         {
           "host": "ddycmnicl95kp.cloudfront.net",
           "source": "Catálogo aprobado",
-          "state": "warning",
-          "detail": "Muestra casi silenciosa; puede ser una pausa de programación",
-          "latency_ms": 471,
+          "state": "online",
+          "detail": "HLS, segmentos, vídeo y audio comprobados",
+          "latency_ms": 1146,
           "video": {
             "codec_name": "h264",
             "codec_type": "video",
@@ -260,7 +212,7 @@
             "sample_rate": "48000",
             "channels": 2,
             "nb_read_packets": "282",
-            "rms_dbfs": -180.0,
+            "rms_dbfs": -21.9,
             "clipping_percent": 0.0
           }
         }
@@ -271,7 +223,7 @@
         "sample_rate": "48000",
         "channels": 2,
         "nb_read_packets": "282",
-        "rms_dbfs": -180.0,
+        "rms_dbfs": -21.9,
         "clipping_percent": 0.0
       },
       "video": {
@@ -281,7 +233,7 @@
         "height": 720,
         "nb_read_packets": "180"
       },
-      "latency_ms": 471
+      "latency_ms": 1146
     },
     {
       "id": "TVR.cl",
@@ -297,13 +249,13 @@
           "source": "m3u.cl Chile",
           "state": "online",
           "detail": "HLS, segmentos, vídeo y audio comprobados",
-          "latency_ms": 7752,
+          "latency_ms": 15392,
           "video": {
             "codec_name": "h264",
             "codec_type": "video",
             "width": 1920,
             "height": 1080,
-            "nb_read_packets": "180"
+            "nb_read_packets": "177"
           },
           "audio": {
             "codec_name": "aac",
@@ -311,7 +263,7 @@
             "sample_rate": "44100",
             "channels": 2,
             "nb_read_packets": "258",
-            "rms_dbfs": -24.7,
+            "rms_dbfs": -21.9,
             "clipping_percent": 0.0
           }
         },
@@ -320,7 +272,7 @@
           "source": "Catálogo aprobado",
           "state": "online",
           "detail": "HLS, segmentos, vídeo y audio comprobados",
-          "latency_ms": 3853,
+          "latency_ms": 5604,
           "video": {
             "codec_name": "h264",
             "codec_type": "video",
@@ -334,7 +286,7 @@
             "sample_rate": "44100",
             "channels": 2,
             "nb_read_packets": "261",
-            "rms_dbfs": -22.0,
+            "rms_dbfs": -23.3,
             "clipping_percent": 0.0
           }
         }
@@ -345,7 +297,7 @@
         "sample_rate": "44100",
         "channels": 2,
         "nb_read_packets": "258",
-        "rms_dbfs": -24.7,
+        "rms_dbfs": -21.9,
         "clipping_percent": 0.0
       },
       "video": {
@@ -353,25 +305,25 @@
         "codec_type": "video",
         "width": 1920,
         "height": 1080,
-        "nb_read_packets": "180"
+        "nb_read_packets": "177"
       },
-      "latency_ms": 7752
+      "latency_ms": 15392
     },
     {
       "id": "Wapp.cl",
       "name": "Wapp TV",
       "group": "Nacionales",
-      "state": "warning",
-      "detail": "Muestra casi silenciosa; puede ser una pausa de programación",
+      "state": "online",
+      "detail": "HLS, segmentos, vídeo y audio comprobados",
       "verified_backups": 0,
       "candidate_count": 1,
       "attempts": [
         {
           "host": "stream.wapptv.cl",
           "source": "Catálogo aprobado",
-          "state": "warning",
-          "detail": "Muestra casi silenciosa; puede ser una pausa de programación",
-          "latency_ms": 8932,
+          "state": "online",
+          "detail": "HLS, segmentos, vídeo y audio comprobados",
+          "latency_ms": 11269,
           "video": {
             "codec_name": "h264",
             "codec_type": "video",
@@ -385,7 +337,7 @@
             "sample_rate": "48000",
             "channels": 2,
             "nb_read_packets": "282",
-            "rms_dbfs": -180.0,
+            "rms_dbfs": -32.5,
             "clipping_percent": 0.0
           }
         }
@@ -396,7 +348,7 @@
         "sample_rate": "48000",
         "channels": 2,
         "nb_read_packets": "282",
-        "rms_dbfs": -180.0,
+        "rms_dbfs": -32.5,
         "clipping_percent": 0.0
       },
       "video": {
@@ -406,7 +358,7 @@
         "height": 1080,
         "nb_read_packets": "181"
       },
-      "latency_ms": 8932
+      "latency_ms": 11269
     },
     {
       "id": "24Horas.cl",
@@ -422,10 +374,10 @@
           "source": "Catálogo aprobado",
           "state": "unverified",
           "detail": "HTTP 403: acceso restringido; no prueba geobloqueo",
-          "latency_ms": 28
+          "latency_ms": 171
         }
       ],
-      "latency_ms": 28
+      "latency_ms": 171
     },
     {
       "id": "T13EnVivo.cl",
@@ -441,7 +393,7 @@
           "source": "Catálogo aprobado",
           "state": "online",
           "detail": "HLS, segmentos, vídeo y audio comprobados",
-          "latency_ms": 4047,
+          "latency_ms": 4987,
           "video": {
             "codec_name": "h264",
             "codec_type": "video",
@@ -454,9 +406,9 @@
             "codec_type": "audio",
             "sample_rate": "44100",
             "channels": 2,
-            "nb_read_packets": "259",
-            "rms_dbfs": -16.2,
-            "clipping_percent": 0.0
+            "nb_read_packets": "258",
+            "rms_dbfs": -16.0,
+            "clipping_percent": 0.01
           }
         },
         {
@@ -464,7 +416,7 @@
           "source": "Catálogo aprobado",
           "state": "online",
           "detail": "HLS, segmentos, vídeo y audio comprobados",
-          "latency_ms": 2629,
+          "latency_ms": 4332,
           "video": {
             "codec_name": "h264",
             "codec_type": "video",
@@ -478,8 +430,8 @@
             "sample_rate": "44100",
             "channels": 2,
             "nb_read_packets": "259",
-            "rms_dbfs": -16.2,
-            "clipping_percent": 0.0
+            "rms_dbfs": -15.6,
+            "clipping_percent": 0.01
           }
         },
         {
@@ -487,7 +439,7 @@
           "source": "iptv-org Chile",
           "state": "offline",
           "detail": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1018)>",
-          "latency_ms": 645
+          "latency_ms": 769
         }
       ],
       "audio": {
@@ -495,9 +447,9 @@
         "codec_type": "audio",
         "sample_rate": "44100",
         "channels": 2,
-        "nb_read_packets": "259",
-        "rms_dbfs": -16.2,
-        "clipping_percent": 0.0
+        "nb_read_packets": "258",
+        "rms_dbfs": -16.0,
+        "clipping_percent": 0.01
       },
       "video": {
         "codec_name": "h264",
@@ -506,7 +458,7 @@
         "height": 720,
         "nb_read_packets": "180"
       },
-      "latency_ms": 4047
+      "latency_ms": 4987
     },
     {
       "id": "CHVNoticias.cl",
@@ -522,7 +474,7 @@
           "source": "Catálogo aprobado",
           "state": "warning",
           "detail": "Muestra casi silenciosa; puede ser una pausa de programación",
-          "latency_ms": 1441,
+          "latency_ms": 3211,
           "video": {
             "codec_name": "h264",
             "codec_type": "video",
@@ -557,7 +509,7 @@
         "height": 720,
         "nb_read_packets": "150"
       },
-      "latency_ms": 1441
+      "latency_ms": 3211
     },
     {
       "id": "BioBioTV.cl",
@@ -571,32 +523,32 @@
         {
           "host": "redirector.rudo.video",
           "source": "Catálogo aprobado",
+          "state": "offline",
+          "detail": "Faltan paquetes de vídeo o una pista de audio",
+          "latency_ms": 32224
+        },
+        {
+          "host": "jireh-7-hls-video-us-isp.dps.live",
+          "source": "iptv-org Chile",
           "state": "online",
           "detail": "HLS, segmentos, vídeo y audio comprobados",
-          "latency_ms": 3266,
+          "latency_ms": 5376,
           "video": {
             "codec_name": "h264",
             "codec_type": "video",
             "width": 1280,
             "height": 720,
-            "nb_read_packets": "181"
+            "nb_read_packets": "179"
           },
           "audio": {
             "codec_name": "aac",
             "codec_type": "audio",
             "sample_rate": "48000",
             "channels": 2,
-            "nb_read_packets": "282",
-            "rms_dbfs": -14.6,
+            "nb_read_packets": "280",
+            "rms_dbfs": -15.7,
             "clipping_percent": 0.0
           }
-        },
-        {
-          "host": "jireh-7-hls-video-us-isp.dps.live",
-          "source": "iptv-org Chile",
-          "state": "offline",
-          "detail": "Tiempo agotado al leer paquetes multimedia",
-          "latency_ms": 47184
         }
       ],
       "audio": {
@@ -604,8 +556,8 @@
         "codec_type": "audio",
         "sample_rate": "48000",
         "channels": 2,
-        "nb_read_packets": "282",
-        "rms_dbfs": -14.6,
+        "nb_read_packets": "280",
+        "rms_dbfs": -15.7,
         "clipping_percent": 0.0
       },
       "video": {
@@ -613,9 +565,9 @@
         "codec_type": "video",
         "width": 1280,
         "height": 720,
-        "nb_read_packets": "181"
+        "nb_read_packets": "179"
       },
-      "latency_ms": 3266
+      "latency_ms": 5376
     },
     {
       "id": "MeganoticiasAhora.cl",
@@ -631,17 +583,17 @@
           "source": "Catálogo aprobado",
           "state": "unverified",
           "detail": "HTTP 401: acceso restringido; no prueba geobloqueo",
-          "latency_ms": 29
+          "latency_ms": 116
         }
       ],
-      "latency_ms": 29
+      "latency_ms": 116
     },
     {
       "id": "ADNTV.cl",
       "name": "ADN TV",
       "group": "Radio con imagen",
       "state": "offline",
-      "detail": "Tiempo agotado al decodificar audio",
+      "detail": "Tiempo agotado al leer paquetes multimedia",
       "verified_backups": 0,
       "candidate_count": 1,
       "attempts": [
@@ -649,11 +601,11 @@
           "host": "redirector.rudo.video",
           "source": "Catálogo aprobado",
           "state": "offline",
-          "detail": "Tiempo agotado al decodificar audio",
-          "latency_ms": 49438
+          "detail": "Tiempo agotado al leer paquetes multimedia",
+          "latency_ms": 38868
         }
       ],
-      "latency_ms": 49438
+      "latency_ms": 38868
     },
     {
       "id": "Cooperativa.cl",
@@ -669,21 +621,21 @@
           "source": "Catálogo aprobado",
           "state": "online",
           "detail": "HLS, segmentos, vídeo y audio comprobados",
-          "latency_ms": 8202,
+          "latency_ms": 13412,
           "video": {
             "codec_name": "h264",
             "codec_type": "video",
             "width": 1280,
             "height": 720,
-            "nb_read_packets": "181"
+            "nb_read_packets": "179"
           },
           "audio": {
             "codec_name": "aac",
             "codec_type": "audio",
             "sample_rate": "48000",
             "channels": 2,
-            "nb_read_packets": "282",
-            "rms_dbfs": -23.8,
+            "nb_read_packets": "280",
+            "rms_dbfs": -24.8,
             "clipping_percent": 0.0
           }
         },
@@ -692,7 +644,7 @@
           "source": "Página pública de la emisora",
           "state": "offline",
           "detail": "HTTP 404",
-          "latency_ms": 199
+          "latency_ms": 383
         }
       ],
       "audio": {
@@ -700,8 +652,8 @@
         "codec_type": "audio",
         "sample_rate": "48000",
         "channels": 2,
-        "nb_read_packets": "282",
-        "rms_dbfs": -23.8,
+        "nb_read_packets": "280",
+        "rms_dbfs": -24.8,
         "clipping_percent": 0.0
       },
       "video": {
@@ -709,16 +661,16 @@
         "codec_type": "video",
         "width": 1280,
         "height": 720,
-        "nb_read_packets": "181"
+        "nb_read_packets": "179"
       },
-      "latency_ms": 8202
+      "latency_ms": 13412
     },
     {
       "id": "AgriculturaTV.cl",
       "name": "Agricultura TV",
       "group": "Radio con imagen",
       "state": "offline",
-      "detail": "Tiempo agotado al decodificar audio",
+      "detail": "Tiempo agotado al leer paquetes multimedia",
       "verified_backups": 0,
       "candidate_count": 1,
       "attempts": [
@@ -726,11 +678,11 @@
           "host": "redirector.rudo.video",
           "source": "Catálogo aprobado",
           "state": "offline",
-          "detail": "Tiempo agotado al decodificar audio",
-          "latency_ms": 48488
+          "detail": "Tiempo agotado al leer paquetes multimedia",
+          "latency_ms": 48229
         }
       ],
-      "latency_ms": 48488
+      "latency_ms": 48229
     },
     {
       "id": "Pauta.cl",
@@ -746,10 +698,10 @@
           "source": "Catálogo aprobado",
           "state": "offline",
           "detail": "Tiempo agotado al decodificar audio",
-          "latency_ms": 48300
+          "latency_ms": 50554
         }
       ],
-      "latency_ms": 48300
+      "latency_ms": 50554
     },
     {
       "id": "CHVDeportes.cl",
@@ -765,10 +717,10 @@
           "source": "Catálogo aprobado",
           "state": "unverified",
           "detail": "HTTP 403: acceso restringido; no prueba geobloqueo",
-          "latency_ms": 208
+          "latency_ms": 375
         }
       ],
-      "latency_ms": 208
+      "latency_ms": 375
     },
     {
       "id": "NTV.cl",
@@ -784,10 +736,10 @@
           "source": "Catálogo aprobado",
           "state": "unverified",
           "detail": "HTTP 403: acceso restringido; no prueba geobloqueo",
-          "latency_ms": 33
+          "latency_ms": 100
         }
       ],
-      "latency_ms": 33
+      "latency_ms": 100
     },
     {
       "id": "TVN3.cl",
@@ -803,7 +755,7 @@
           "source": "Catálogo aprobado",
           "state": "online",
           "detail": "HLS, segmentos, vídeo y audio comprobados",
-          "latency_ms": 2313,
+          "latency_ms": 3603,
           "video": {
             "codec_name": "h264",
             "codec_type": "video",
@@ -816,8 +768,8 @@
             "codec_type": "audio",
             "sample_rate": "44100",
             "channels": 2,
-            "nb_read_packets": "208",
-            "rms_dbfs": -22.4,
+            "nb_read_packets": "204",
+            "rms_dbfs": -19.1,
             "clipping_percent": 0.0
           }
         }
@@ -827,8 +779,8 @@
         "codec_type": "audio",
         "sample_rate": "44100",
         "channels": 2,
-        "nb_read_packets": "208",
-        "rms_dbfs": -22.4,
+        "nb_read_packets": "204",
+        "rms_dbfs": -19.1,
         "clipping_percent": 0.0
       },
       "video": {
@@ -838,7 +790,7 @@
         "height": 720,
         "nb_read_packets": "180"
       },
-      "latency_ms": 2313
+      "latency_ms": 3603
     },
     {
       "id": "TVSenado.cl",
@@ -854,7 +806,7 @@
           "source": "Catálogo aprobado",
           "state": "online",
           "detail": "HLS, segmentos, vídeo y audio comprobados",
-          "latency_ms": 11167,
+          "latency_ms": 14138,
           "video": {
             "codec_name": "h264",
             "codec_type": "video",
@@ -868,7 +820,7 @@
             "sample_rate": "48000",
             "channels": 2,
             "nb_read_packets": "137",
-            "rms_dbfs": -20.9,
+            "rms_dbfs": -24.8,
             "clipping_percent": 0.0
           }
         }
@@ -879,7 +831,7 @@
         "sample_rate": "48000",
         "channels": 2,
         "nb_read_packets": "137",
-        "rms_dbfs": -20.9,
+        "rms_dbfs": -24.8,
         "clipping_percent": 0.0
       },
       "video": {
@@ -889,7 +841,7 @@
         "height": 360,
         "nb_read_packets": "173"
       },
-      "latency_ms": 11167
+      "latency_ms": 14138
     },
     {
       "id": "UChileTV.cl",
@@ -905,17 +857,17 @@
           "source": "Catálogo aprobado",
           "state": "unverified",
           "detail": "HTTP 403: acceso restringido; no prueba geobloqueo",
-          "latency_ms": 504
+          "latency_ms": 788
         },
         {
           "host": "pantera1-100gb-cl-movistar.dps.live",
           "source": "Catálogo aprobado",
           "state": "unverified",
           "detail": "HTTP 403: acceso restringido; no prueba geobloqueo",
-          "latency_ms": 490
+          "latency_ms": 582
         }
       ],
-      "latency_ms": 504
+      "latency_ms": 788
     },
     {
       "id": "TVU.cl",
@@ -931,21 +883,21 @@
           "source": "Catálogo aprobado",
           "state": "online",
           "detail": "HLS, segmentos, vídeo y audio comprobados",
-          "latency_ms": 7033,
+          "latency_ms": 11596,
           "video": {
             "codec_name": "h264",
             "codec_type": "video",
             "width": 854,
             "height": 480,
-            "nb_read_packets": "180"
+            "nb_read_packets": "358"
           },
           "audio": {
             "codec_name": "aac",
             "codec_type": "audio",
             "sample_rate": "48000",
             "channels": 2,
-            "nb_read_packets": "281",
-            "rms_dbfs": -50.6,
+            "nb_read_packets": "282",
+            "rms_dbfs": -22.5,
             "clipping_percent": 0.0
           }
         },
@@ -954,13 +906,13 @@
           "source": "Catálogo aprobado",
           "state": "online",
           "detail": "HLS, segmentos, vídeo y audio comprobados",
-          "latency_ms": 6813,
+          "latency_ms": 11943,
           "video": {
             "codec_name": "h264",
             "codec_type": "video",
             "width": 854,
             "height": 480,
-            "nb_read_packets": "179"
+            "nb_read_packets": "360"
           },
           "audio": {
             "codec_name": "aac",
@@ -968,7 +920,7 @@
             "sample_rate": "48000",
             "channels": 2,
             "nb_read_packets": "282",
-            "rms_dbfs": -43.9,
+            "rms_dbfs": -22.7,
             "clipping_percent": 0.0
           }
         }
@@ -978,8 +930,8 @@
         "codec_type": "audio",
         "sample_rate": "48000",
         "channels": 2,
-        "nb_read_packets": "281",
-        "rms_dbfs": -50.6,
+        "nb_read_packets": "282",
+        "rms_dbfs": -22.5,
         "clipping_percent": 0.0
       },
       "video": {
@@ -987,9 +939,9 @@
         "codec_type": "video",
         "width": 854,
         "height": 480,
-        "nb_read_packets": "180"
+        "nb_read_packets": "358"
       },
-      "latency_ms": 7033
+      "latency_ms": 11596
     },
     {
       "id": "UCVTV.cl",
@@ -1005,7 +957,7 @@
           "source": "Catálogo aprobado",
           "state": "online",
           "detail": "HLS, segmentos, vídeo y audio comprobados",
-          "latency_ms": 7136,
+          "latency_ms": 10623,
           "video": {
             "codec_name": "h264",
             "codec_type": "video",
@@ -1019,7 +971,7 @@
             "sample_rate": "48000",
             "channels": 2,
             "nb_read_packets": "282",
-            "rms_dbfs": -35.2,
+            "rms_dbfs": -31.4,
             "clipping_percent": 0.0
           }
         }
@@ -1030,7 +982,7 @@
         "sample_rate": "48000",
         "channels": 2,
         "nb_read_packets": "282",
-        "rms_dbfs": -35.2,
+        "rms_dbfs": -31.4,
         "clipping_percent": 0.0
       },
       "video": {
@@ -1040,7 +992,7 @@
         "height": 720,
         "nb_read_packets": "90"
       },
-      "latency_ms": 7136
+      "latency_ms": 10623
     },
     {
       "id": "TVUsach.cl",
@@ -1056,30 +1008,7 @@
           "source": "Catálogo aprobado",
           "state": "online",
           "detail": "HLS, segmentos, vídeo y audio comprobados",
-          "latency_ms": 8427,
-          "video": {
-            "codec_name": "h264",
-            "codec_type": "video",
-            "width": 640,
-            "height": 360,
-            "nb_read_packets": "176"
-          },
-          "audio": {
-            "codec_name": "aac",
-            "codec_type": "audio",
-            "sample_rate": "44100",
-            "channels": 2,
-            "nb_read_packets": "258",
-            "rms_dbfs": -12.4,
-            "clipping_percent": 0.0
-          }
-        },
-        {
-          "host": "stv4.janus.cl",
-          "source": "m3u.cl Chile",
-          "state": "online",
-          "detail": "HLS, segmentos, vídeo y audio comprobados",
-          "latency_ms": 7778,
+          "latency_ms": 8665,
           "video": {
             "codec_name": "h264",
             "codec_type": "video",
@@ -1092,8 +1021,31 @@
             "codec_type": "audio",
             "sample_rate": "44100",
             "channels": 2,
-            "nb_read_packets": "258",
-            "rms_dbfs": -13.1,
+            "nb_read_packets": "257",
+            "rms_dbfs": -18.1,
+            "clipping_percent": 0.0
+          }
+        },
+        {
+          "host": "stv4.janus.cl",
+          "source": "m3u.cl Chile",
+          "state": "online",
+          "detail": "HLS, segmentos, vídeo y audio comprobados",
+          "latency_ms": 7749,
+          "video": {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 640,
+            "height": 360,
+            "nb_read_packets": "177"
+          },
+          "audio": {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 2,
+            "nb_read_packets": "259",
+            "rms_dbfs": -18.3,
             "clipping_percent": 0.0
           }
         }
@@ -1103,8 +1055,8 @@
         "codec_type": "audio",
         "sample_rate": "44100",
         "channels": 2,
-        "nb_read_packets": "258",
-        "rms_dbfs": -12.4,
+        "nb_read_packets": "257",
+        "rms_dbfs": -18.1,
         "clipping_percent": 0.0
       },
       "video": {
@@ -1112,9 +1064,9 @@
         "codec_type": "video",
         "width": 640,
         "height": 360,
-        "nb_read_packets": "176"
+        "nb_read_packets": "178"
       },
-      "latency_ms": 8427
+      "latency_ms": 8665
     },
     {
       "id": "13C.cl",
@@ -1130,21 +1082,21 @@
           "source": "Catálogo aprobado",
           "state": "online",
           "detail": "HLS, segmentos, vídeo y audio comprobados",
-          "latency_ms": 59925,
+          "latency_ms": 25829,
           "video": {
             "codec_name": "h264",
             "codec_type": "video",
-            "width": 426,
-            "height": 240,
-            "nb_read_packets": "155"
+            "width": 854,
+            "height": 480,
+            "nb_read_packets": "180"
           },
           "audio": {
             "codec_name": "aac",
             "codec_type": "audio",
             "sample_rate": "48000",
             "channels": 2,
-            "nb_read_packets": "240",
-            "rms_dbfs": -22.4,
+            "nb_read_packets": "280",
+            "rms_dbfs": -29.4,
             "clipping_percent": 0.0
           }
         }
@@ -1154,18 +1106,18 @@
         "codec_type": "audio",
         "sample_rate": "48000",
         "channels": 2,
-        "nb_read_packets": "240",
-        "rms_dbfs": -22.4,
+        "nb_read_packets": "280",
+        "rms_dbfs": -29.4,
         "clipping_percent": 0.0
       },
       "video": {
         "codec_name": "h264",
         "codec_type": "video",
-        "width": 426,
-        "height": 240,
-        "nb_read_packets": "155"
+        "width": 854,
+        "height": 480,
+        "nb_read_packets": "180"
       },
-      "latency_ms": 59925
+      "latency_ms": 25829
     },
     {
       "id": "13Realities.cl",
@@ -1179,32 +1131,32 @@
         {
           "host": "redirector.dps.live",
           "source": "Catálogo aprobado",
+          "state": "offline",
+          "detail": "Tiempo agotado al decodificar audio",
+          "latency_ms": 60734
+        },
+        {
+          "host": "origin.dpsgo.com",
+          "source": "Catálogo aprobado",
           "state": "online",
           "detail": "HLS, segmentos, vídeo y audio comprobados",
-          "latency_ms": 30932,
+          "latency_ms": 34897,
           "video": {
             "codec_name": "h264",
             "codec_type": "video",
             "width": 1280,
             "height": 720,
-            "nb_read_packets": "30"
+            "nb_read_packets": "150"
           },
           "audio": {
             "codec_name": "aac",
             "codec_type": "audio",
             "sample_rate": "48000",
             "channels": 2,
-            "nb_read_packets": "47",
-            "rms_dbfs": -15.3,
+            "nb_read_packets": "234",
+            "rms_dbfs": -30.8,
             "clipping_percent": 0.0
           }
-        },
-        {
-          "host": "origin.dpsgo.com",
-          "source": "Catálogo aprobado",
-          "state": "offline",
-          "detail": "The read operation timed out",
-          "latency_ms": 55817
         }
       ],
       "audio": {
@@ -1212,8 +1164,8 @@
         "codec_type": "audio",
         "sample_rate": "48000",
         "channels": 2,
-        "nb_read_packets": "47",
-        "rms_dbfs": -15.3,
+        "nb_read_packets": "234",
+        "rms_dbfs": -30.8,
         "clipping_percent": 0.0
       },
       "video": {
@@ -1221,9 +1173,9 @@
         "codec_type": "video",
         "width": 1280,
         "height": 720,
-        "nb_read_packets": "30"
+        "nb_read_packets": "150"
       },
-      "latency_ms": 30932
+      "latency_ms": 34897
     },
     {
       "id": "Mega2.cl",
@@ -1239,46 +1191,126 @@
       "id": "13Festival.cl",
       "name": "13 Festival",
       "group": "Música",
-      "state": "offline",
-      "detail": "Tiempo agotado al decodificar audio",
-      "verified_backups": 0,
+      "state": "warning",
+      "detail": "Muestra casi silenciosa; puede ser una pausa de programación",
+      "verified_backups": 1,
       "candidate_count": 2,
       "attempts": [
         {
           "host": "origin.dpsgo.com",
           "source": "Catálogo aprobado",
-          "state": "offline",
-          "detail": "Tiempo agotado al decodificar audio",
-          "latency_ms": 84662
+          "state": "warning",
+          "detail": "Muestra casi silenciosa; puede ser una pausa de programación",
+          "latency_ms": 4399,
+          "video": {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "nb_read_packets": "179"
+          },
+          "audio": {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 2,
+            "nb_read_packets": "282",
+            "rms_dbfs": -180.0,
+            "clipping_percent": 0.0
+          }
         },
         {
           "host": "redirector.dps.live",
           "source": "Catálogo aprobado",
-          "state": "offline",
-          "detail": "Tiempo agotado al decodificar audio",
-          "latency_ms": 76118
+          "state": "warning",
+          "detail": "Muestra casi silenciosa; puede ser una pausa de programación",
+          "latency_ms": 4547,
+          "video": {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "nb_read_packets": "177"
+          },
+          "audio": {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 2,
+            "nb_read_packets": "279",
+            "rms_dbfs": -180.0,
+            "clipping_percent": 0.0
+          }
         }
       ],
-      "latency_ms": 84662
+      "audio": {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "nb_read_packets": "282",
+        "rms_dbfs": -180.0,
+        "clipping_percent": 0.0
+      },
+      "video": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "nb_read_packets": "179"
+      },
+      "latency_ms": 4399
     },
     {
       "id": "13Humor.cl",
       "name": "13 Humor",
       "group": "Entretenimiento",
-      "state": "offline",
-      "detail": "Tiempo agotado al decodificar audio",
+      "state": "online",
+      "detail": "HLS, segmentos, vídeo y audio comprobados",
       "verified_backups": 0,
       "candidate_count": 1,
       "attempts": [
         {
           "host": "origin.dpsgo.com",
           "source": "Catálogo aprobado",
-          "state": "offline",
-          "detail": "Tiempo agotado al decodificar audio",
-          "latency_ms": 76842
+          "state": "online",
+          "detail": "HLS, segmentos, vídeo y audio comprobados",
+          "latency_ms": 34832,
+          "video": {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "nb_read_packets": "30"
+          },
+          "audio": {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 2,
+            "nb_read_packets": "47",
+            "rms_dbfs": -21.1,
+            "clipping_percent": 0.0
+          }
         }
       ],
-      "latency_ms": 76842
+      "audio": {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "nb_read_packets": "47",
+        "rms_dbfs": -21.1,
+        "clipping_percent": 0.0
+      },
+      "video": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "nb_read_packets": "30"
+      },
+      "latency_ms": 34832
     },
     {
       "id": "13Kids.cl",
@@ -1294,21 +1326,21 @@
           "source": "Catálogo aprobado",
           "state": "online",
           "detail": "HLS, segmentos, vídeo y audio comprobados",
-          "latency_ms": 77818,
+          "latency_ms": 25446,
           "video": {
             "codec_name": "h264",
             "codec_type": "video",
-            "width": 426,
-            "height": 240,
-            "nb_read_packets": "16"
+            "width": 1280,
+            "height": 720,
+            "nb_read_packets": "151"
           },
           "audio": {
             "codec_name": "aac",
             "codec_type": "audio",
             "sample_rate": "48000",
             "channels": 2,
-            "nb_read_packets": "21",
-            "rms_dbfs": -21.0,
+            "nb_read_packets": "234",
+            "rms_dbfs": -24.5,
             "clipping_percent": 0.0
           }
         }
@@ -1318,18 +1350,18 @@
         "codec_type": "audio",
         "sample_rate": "48000",
         "channels": 2,
-        "nb_read_packets": "21",
-        "rms_dbfs": -21.0,
+        "nb_read_packets": "234",
+        "rms_dbfs": -24.5,
         "clipping_percent": 0.0
       },
       "video": {
         "codec_name": "h264",
         "codec_type": "video",
-        "width": 426,
-        "height": 240,
-        "nb_read_packets": "16"
+        "width": 1280,
+        "height": 720,
+        "nb_read_packets": "151"
       },
-      "latency_ms": 77818
+      "latency_ms": 25446
     },
     {
       "id": "13E.cl",
@@ -1345,10 +1377,10 @@
           "source": "Catálogo aprobado",
           "state": "offline",
           "detail": "HTTP 404",
-          "latency_ms": 204
+          "latency_ms": 607
         }
       ],
-      "latency_ms": 204
+      "latency_ms": 607
     },
     {
       "id": "13T.cl",
@@ -1364,21 +1396,21 @@
           "source": "Catálogo aprobado",
           "state": "online",
           "detail": "HLS, segmentos, vídeo y audio comprobados",
-          "latency_ms": 70034,
+          "latency_ms": 43560,
           "video": {
             "codec_name": "h264",
             "codec_type": "video",
-            "width": 426,
-            "height": 240,
-            "nb_read_packets": "38"
+            "width": 854,
+            "height": 480,
+            "nb_read_packets": "151"
           },
           "audio": {
             "codec_name": "aac",
             "codec_type": "audio",
             "sample_rate": "48000",
             "channels": 2,
-            "nb_read_packets": "57",
-            "rms_dbfs": -27.0,
+            "nb_read_packets": "234",
+            "rms_dbfs": -26.7,
             "clipping_percent": 0.0
           }
         }
@@ -1388,18 +1420,18 @@
         "codec_type": "audio",
         "sample_rate": "48000",
         "channels": 2,
-        "nb_read_packets": "57",
-        "rms_dbfs": -27.0,
+        "nb_read_packets": "234",
+        "rms_dbfs": -26.7,
         "clipping_percent": 0.0
       },
       "video": {
         "codec_name": "h264",
         "codec_type": "video",
-        "width": 426,
-        "height": 240,
-        "nb_read_packets": "38"
+        "width": 854,
+        "height": 480,
+        "nb_read_packets": "151"
       },
-      "latency_ms": 70034
+      "latency_ms": 43560
     },
     {
       "id": "13P.cl",
@@ -1415,10 +1447,10 @@
           "source": "Catálogo aprobado",
           "state": "offline",
           "detail": "HTTP 404",
-          "latency_ms": 311
+          "latency_ms": 306
         }
       ],
-      "latency_ms": 311
+      "latency_ms": 306
     },
     {
       "id": "Canal9BioBioTelevision.cl",
@@ -1434,13 +1466,13 @@
           "source": "Catálogo aprobado",
           "state": "online",
           "detail": "HLS, segmentos, vídeo y audio comprobados",
-          "latency_ms": 7111,
+          "latency_ms": 13584,
           "video": {
             "codec_name": "h264",
             "codec_type": "video",
-            "width": 854,
-            "height": 480,
-            "nb_read_packets": "180"
+            "width": 1280,
+            "height": 720,
+            "nb_read_packets": "179"
           },
           "audio": {
             "codec_name": "aac",
@@ -1448,7 +1480,7 @@
             "sample_rate": "48000",
             "channels": 2,
             "nb_read_packets": "282",
-            "rms_dbfs": -28.5,
+            "rms_dbfs": -18.0,
             "clipping_percent": 0.0
           }
         }
@@ -1459,17 +1491,17 @@
         "sample_rate": "48000",
         "channels": 2,
         "nb_read_packets": "282",
-        "rms_dbfs": -28.5,
+        "rms_dbfs": -18.0,
         "clipping_percent": 0.0
       },
       "video": {
         "codec_name": "h264",
         "codec_type": "video",
-        "width": 854,
-        "height": 480,
-        "nb_read_packets": "180"
+        "width": 1280,
+        "height": 720,
+        "nb_read_packets": "179"
       },
-      "latency_ms": 7111
+      "latency_ms": 13584
     },
     {
       "id": "AntofagastaTV.cl",
@@ -1485,7 +1517,7 @@
           "source": "Catálogo aprobado",
           "state": "online",
           "detail": "HLS, segmentos, vídeo y audio comprobados",
-          "latency_ms": 7814,
+          "latency_ms": 11846,
           "video": {
             "codec_name": "h264",
             "codec_type": "video",
@@ -1498,8 +1530,8 @@
             "codec_type": "audio",
             "sample_rate": "48000",
             "channels": 2,
-            "nb_read_packets": "281",
-            "rms_dbfs": -19.6,
+            "nb_read_packets": "282",
+            "rms_dbfs": -19.2,
             "clipping_percent": 0.0
           }
         },
@@ -1508,21 +1540,21 @@
           "source": "m3u.cl Chile",
           "state": "online",
           "detail": "HLS, segmentos, vídeo y audio comprobados",
-          "latency_ms": 8062,
+          "latency_ms": 18896,
           "video": {
             "codec_name": "h264",
             "codec_type": "video",
             "width": 1920,
             "height": 1080,
-            "nb_read_packets": "179"
+            "nb_read_packets": "180"
           },
           "audio": {
             "codec_name": "aac",
             "codec_type": "audio",
             "sample_rate": "48000",
             "channels": 2,
-            "nb_read_packets": "281",
-            "rms_dbfs": -19.0,
+            "nb_read_packets": "282",
+            "rms_dbfs": -17.1,
             "clipping_percent": 0.0
           }
         }
@@ -1532,8 +1564,8 @@
         "codec_type": "audio",
         "sample_rate": "48000",
         "channels": 2,
-        "nb_read_packets": "281",
-        "rms_dbfs": -19.6,
+        "nb_read_packets": "282",
+        "rms_dbfs": -19.2,
         "clipping_percent": 0.0
       },
       "video": {
@@ -1543,7 +1575,7 @@
         "height": 1080,
         "nb_read_packets": "179"
       },
-      "latency_ms": 7814
+      "latency_ms": 11846
     },
     {
       "id": "IquiqueTV.cl",
@@ -1559,7 +1591,7 @@
           "source": "Catálogo aprobado",
           "state": "online",
           "detail": "HLS, segmentos, vídeo y audio comprobados",
-          "latency_ms": 8150,
+          "latency_ms": 10945,
           "video": {
             "codec_name": "h264",
             "codec_type": "video",
@@ -1572,8 +1604,8 @@
             "codec_type": "audio",
             "sample_rate": "48000",
             "channels": 2,
-            "nb_read_packets": "279",
-            "rms_dbfs": -22.0,
+            "nb_read_packets": "280",
+            "rms_dbfs": -18.6,
             "clipping_percent": 0.0
           }
         }
@@ -1583,8 +1615,8 @@
         "codec_type": "audio",
         "sample_rate": "48000",
         "channels": 2,
-        "nb_read_packets": "279",
-        "rms_dbfs": -22.0,
+        "nb_read_packets": "280",
+        "rms_dbfs": -18.6,
         "clipping_percent": 0.0
       },
       "video": {
@@ -1594,7 +1626,7 @@
         "height": 1080,
         "nb_read_packets": "178"
       },
-      "latency_ms": 8150
+      "latency_ms": 10945
     },
     {
       "id": "ITVPatagonia.cl",
@@ -1610,7 +1642,7 @@
           "source": "m3u.cl Chile",
           "state": "online",
           "detail": "HLS, segmentos, vídeo y audio comprobados",
-          "latency_ms": 7726,
+          "latency_ms": 12906,
           "video": {
             "codec_name": "h264",
             "codec_type": "video",
@@ -1624,7 +1656,7 @@
             "sample_rate": "48000",
             "channels": 2,
             "nb_read_packets": "282",
-            "rms_dbfs": -41.9,
+            "rms_dbfs": -31.1,
             "clipping_percent": 0.0
           }
         },
@@ -1633,7 +1665,7 @@
           "source": "Catálogo aprobado",
           "state": "online",
           "detail": "HLS, segmentos, vídeo y audio comprobados",
-          "latency_ms": 4507,
+          "latency_ms": 4725,
           "video": {
             "codec_name": "h264",
             "codec_type": "video",
@@ -1646,8 +1678,8 @@
             "codec_type": "audio",
             "sample_rate": "48000",
             "channels": 2,
-            "nb_read_packets": "282",
-            "rms_dbfs": -38.7,
+            "nb_read_packets": "281",
+            "rms_dbfs": -31.0,
             "clipping_percent": 0.0
           }
         },
@@ -1656,7 +1688,7 @@
           "source": "Catálogo aprobado",
           "state": "online",
           "detail": "HLS, segmentos, vídeo y audio comprobados",
-          "latency_ms": 3316,
+          "latency_ms": 4954,
           "video": {
             "codec_name": "h264",
             "codec_type": "video",
@@ -1670,7 +1702,7 @@
             "sample_rate": "48000",
             "channels": 2,
             "nb_read_packets": "282",
-            "rms_dbfs": -47.2,
+            "rms_dbfs": -31.0,
             "clipping_percent": 0.0
           }
         }
@@ -1681,7 +1713,7 @@
         "sample_rate": "48000",
         "channels": 2,
         "nb_read_packets": "282",
-        "rms_dbfs": -41.9,
+        "rms_dbfs": -31.1,
         "clipping_percent": 0.0
       },
       "video": {
@@ -1691,58 +1723,26 @@
         "height": 720,
         "nb_read_packets": "177"
       },
-      "latency_ms": 7726
+      "latency_ms": 12906
     },
     {
       "id": "ElPinguinoTV.cl",
       "name": "El Pingüino TV",
       "group": "Regionales",
-      "state": "online",
-      "detail": "HLS, segmentos, vídeo y audio comprobados",
+      "state": "offline",
+      "detail": "Tiempo agotado al leer paquetes multimedia",
       "verified_backups": 0,
       "candidate_count": 1,
       "attempts": [
         {
           "host": "redirector.dps.live",
           "source": "Catálogo aprobado",
-          "state": "online",
-          "detail": "HLS, segmentos, vídeo y audio comprobados",
-          "latency_ms": 38913,
-          "video": {
-            "codec_name": "h264",
-            "codec_type": "video",
-            "width": 1280,
-            "height": 720,
-            "nb_read_packets": "181"
-          },
-          "audio": {
-            "codec_name": "aac",
-            "codec_type": "audio",
-            "sample_rate": "48000",
-            "channels": 2,
-            "nb_read_packets": "280",
-            "rms_dbfs": -16.6,
-            "clipping_percent": 0.0
-          }
+          "state": "offline",
+          "detail": "Tiempo agotado al leer paquetes multimedia",
+          "latency_ms": 29534
         }
       ],
-      "audio": {
-        "codec_name": "aac",
-        "codec_type": "audio",
-        "sample_rate": "48000",
-        "channels": 2,
-        "nb_read_packets": "280",
-        "rms_dbfs": -16.6,
-        "clipping_percent": 0.0
-      },
-      "video": {
-        "codec_name": "h264",
-        "codec_type": "video",
-        "width": 1280,
-        "height": 720,
-        "nb_read_packets": "181"
-      },
-      "latency_ms": 38913
+      "latency_ms": 29534
     },
     {
       "id": "UMAGTV.cl",
@@ -1758,10 +1758,10 @@
           "source": "Catálogo aprobado",
           "state": "offline",
           "detail": "HTTP 404",
-          "latency_ms": 589
+          "latency_ms": 659
         }
       ],
-      "latency_ms": 589
+      "latency_ms": 659
     },
     {
       "id": "DW.es",
@@ -1777,7 +1777,7 @@
           "source": "Catálogo aprobado",
           "state": "online",
           "detail": "HLS, segmentos, vídeo y audio comprobados",
-          "latency_ms": 1220,
+          "latency_ms": 2277,
           "video": {
             "codec_name": "h264",
             "codec_type": "video",
@@ -1790,8 +1790,8 @@
             "codec_type": "audio",
             "sample_rate": "48000",
             "channels": 2,
-            "nb_read_packets": "282",
-            "rms_dbfs": -28.0,
+            "nb_read_packets": "276",
+            "rms_dbfs": -26.7,
             "clipping_percent": 0.0
           }
         }
@@ -1801,8 +1801,8 @@
         "codec_type": "audio",
         "sample_rate": "48000",
         "channels": 2,
-        "nb_read_packets": "282",
-        "rms_dbfs": -28.0,
+        "nb_read_packets": "276",
+        "rms_dbfs": -26.7,
         "clipping_percent": 0.0
       },
       "video": {
@@ -1812,7 +1812,7 @@
         "height": 540,
         "nb_read_packets": "299"
       },
-      "latency_ms": 1220
+      "latency_ms": 2277
     },
     {
       "id": "TVChile.cl",
@@ -1828,10 +1828,10 @@
           "source": "Catálogo aprobado",
           "state": "unverified",
           "detail": "HTTP 403: acceso restringido; no prueba geobloqueo",
-          "latency_ms": 31
+          "latency_ms": 150
         }
       ],
-      "latency_ms": 31
+      "latency_ms": 150
     }
   ]
 }
